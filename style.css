@@ -1,0 +1,114 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+body {
+    background-color: #0f172a;
+    /* Fundo escuro da página */
+    color: #f8fafc;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 50px 20px;
+}
+
+/* O bloco central com fundo destacado */
+.container {
+    background-color: #1e293b;
+    padding: 30px;
+    border-radius: 12px;
+    width: 100%;
+    max-width: 520px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
+    border: 1px solid #334155;
+}
+
+h1 {
+    font-size: 22px;
+    margin-bottom: 20px;
+    color: #38bdf8;
+    text-align: center;
+}
+
+label {
+    display: block;
+    margin-bottom: 8px;
+    font-size: 14px;
+    color: #94a3b8;
+}
+
+form div {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+input[type="text"] {
+    width: 100%;
+    padding: 10px 14px;
+    background-color: #0f172a;
+    border: 1px solid #475569;
+    border-radius: 6px;
+    color: #f8fafc;
+    font-size: 15px;
+    outline: none;
+    transition: border-color 0.2s;
+}
+
+input[type="text"]:focus {
+    border-color: #38bdf8;
+}
+
+button {
+    background-color: #0284c7;
+    color: #ffffff;
+    border: none;
+    padding: 10px 16px;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+button:hover {
+    background-color: #0369a1;
+}
+
+/* Formatação dos registos e hiperligações do PHP */
+a {
+    display: inline-block;
+    padding: 4px 8px;
+    font-size: 13px;
+    text-decoration: none;
+    border-radius: 4px;
+    margin-left: 6px;
+    font-weight: 500;
+}
+
+/* Link de editar */
+a[href*="editar"] {
+    color: #38bdf8;
+    background-color: rgba(56, 189, 248, 0.1);
+}
+
+a[href*="editar"]:hover {
+    background-color: rgba(56, 189, 248, 0.2);
+}
+
+/* Link de apagar/eliminar */
+a[href*="delete"],
+a[href*="deletar"] {
+    color: #f87171;
+    background-color: rgba(248, 113, 113, 0.1);
+}
+
+a[href*="delete"]:hover,
+a[href*="deletar"]:hover {
+    background-color: rgba(248, 113, 113, 0.2);
+}
